@@ -1,0 +1,14 @@
+# Keep local evidence and any private settings out of public history.
+private/
+raw/
+local/
+*.local
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.kdbx
+*.backup
+*.bak
